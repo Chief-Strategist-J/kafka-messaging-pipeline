@@ -1,0 +1,11 @@
+# Kafka client - uses native librdkafka under the hood (fastest Python Kafka client)
+confluent-kafka==2.4.0
+
+# PostgreSQL async driver
+psycopg2-binary==2.9.9
+
+# Redis client with connection pooling
+redis==5.0.4
+
+# Utilities
+python-dateutil==2.9.0
